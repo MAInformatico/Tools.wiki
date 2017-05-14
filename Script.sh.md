@@ -1,0 +1,1 @@
+This script does an update task on your server and send you an email including tasks's results.
