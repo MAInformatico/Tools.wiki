@@ -1,1 +1,0 @@
-This script gives you a menu to manage your git account. Including features like: clone, pull or push local/remote repositories.
